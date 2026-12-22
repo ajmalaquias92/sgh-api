@@ -1,0 +1,15 @@
+.main-container {
+  background-image: url(../images/main-bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* .main-container::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: #02257265;
+} */
